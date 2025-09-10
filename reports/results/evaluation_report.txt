@@ -1,0 +1,52 @@
+
+IRIS CLASSIFICATION MODEL EVALUATION REPORT
+==========================================
+
+🏆 TOP PERFORMING MODEL:
+Model: Logistic Regression
+Feature Set: Enhanced
+Test Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1-Score: 1.0000
+Composite Score: 1.0000
+
+📈 FEATURE SET PERFORMANCE RANKING:
+                Test Accuracy  Precision  Recall  F1-Score  Composite_Score
+Feature Set                                                                
+Enhanced               0.9533     0.9550  0.9533    0.9532           0.9537
+Original               0.9533     0.9550  0.9533    0.9532           0.9537
+StandardScaler         0.9400     0.9428  0.9400    0.9398           0.9405
+MinMaxScaler           0.9333     0.9355  0.9333    0.9332           0.9337
+
+🤖 MODEL PERFORMANCE RANKING:
+                        Test Accuracy  Precision  Recall  F1-Score  Composite_Score
+Model                                                                              
+k-Nearest Neighbors            0.9667     0.9710  0.9667    0.9665           0.9675
+Support Vector Machine         0.9583     0.9606  0.9583    0.9583           0.9588
+Logistic Regression            0.9500     0.9513  0.9500    0.9499           0.9503
+Random Forest                  0.9250     0.9269  0.9250    0.9249           0.9254
+Decision Tree                  0.9250     0.9256  0.9250    0.9249           0.9251
+
+📊 COMPLETE EVALUATION RESULTS:
+                     Model     Feature Set  Train Accuracy  Test Accuracy  Precision    Recall  F1-Score  CV Mean  CV Std  Composite_Score
+3      Logistic Regression        Enhanced               0       1.000000   1.000000  1.000000  1.000000        0       0         1.000000
+4      k-Nearest Neighbors        Original               0       1.000000   1.000000  1.000000  1.000000        0       0         1.000000
+0      Logistic Regression        Original               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+7      k-Nearest Neighbors        Enhanced               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+9   Support Vector Machine  StandardScaler               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+8   Support Vector Machine        Original               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+10  Support Vector Machine    MinMaxScaler               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+6      k-Nearest Neighbors    MinMaxScaler               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+19           Random Forest        Enhanced               0       0.966667   0.969697  0.966667  0.966583        0       0         0.967256
+5      k-Nearest Neighbors  StandardScaler               0       0.933333   0.944444  0.933333  0.932660        0       0         0.935421
+1      Logistic Regression  StandardScaler               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+11  Support Vector Machine        Enhanced               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+12           Decision Tree        Original               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+13           Decision Tree  StandardScaler               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+14           Decision Tree    MinMaxScaler               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+17           Random Forest  StandardScaler               0       0.933333   0.933333  0.933333  0.933333        0       0         0.933333
+2      Logistic Regression    MinMaxScaler               0       0.900000   0.902357  0.900000  0.899749        0       0         0.900421
+15           Decision Tree        Enhanced               0       0.900000   0.902357  0.900000  0.899749        0       0         0.900421
+16           Random Forest        Original               0       0.900000   0.902357  0.900000  0.899749        0       0         0.900421
+18           Random Forest    MinMaxScaler               0       0.900000   0.902357  0.900000  0.899749        0       0         0.900421
